@@ -1,23 +1,26 @@
 # ChokeAnalyzer
-This is where she makes a mod.
 
-<img src="logo.png" width="150" alt="the mod's logo" />
+A *Geometry Dash* mod built with **Geode** that tracks deaths exclusively in **Normal Mode**, highlights top choke points, and provides a configurable **RobTop-style** menu and live HUD.
 
-*Update logo.png to change your mod's icon (please)*
+## Features
 
-## Getting started
-We recommend heading over to [the getting started section on our docs](https://docs.geode-sdk.org/getting-started/) for useful info on what to do next.
+* **Normal Mode Death Tracking**: Counts deaths only when dying in Normal mode (one count per attempt) and calculates averages, current streak, best streak, and death share percentage.
+* **Automatic Level Session Reset**: Resets level session stats to zero upon exiting a level or starting a new level session so old data never carries over.
+* **RobTop-Style Layered UI**: Multi-layer rounded buttons and panels featuring an outer white border/glow, dark outline, and inner beveled body.
+* **Configurable Live HUD (`HUD` Tab)**:
+  * Live HUD preview inside the menu.
+  * Toggle Top 1 or Top 3 choke rows, average percentage, streaks, and background box.
+  * Adjust screen corner (`TOP RIGHT`, `TOP LEFT`, `BOT RIGHT`, `BOT LEFT`) and HUD scale.
+* **Theme & Look Customizer (`LOOK` Tab)**:
+  * Switch between **Dark Red**, **Classic GD**, **Geode**, and **Rainbow** themes.
+  * Options to highlight Top #1, ignore early deaths (`<= 2%`), show share percentages, and toggle the live HUD.
 
-## Build instructions
-For more info, see [our docs](https://docs.geode-sdk.org/getting-started/create-mod#build)
-```sh
-# Assuming you have the Geode CLI set up already
+## Requirements & Building
+
+* **Geode SDK** (`geode` `6.1.0` target)
+* **Geometry Dash** (`2.2091`)
+
+To build the mod:
+
+```bash
 geode build
-```
-
-# Resources
-* [Geode SDK Documentation](https://docs.geode-sdk.org/)
-* [Geode SDK Source Code](https://github.com/geode-sdk/geode/)
-* [Geode CLI](https://github.com/geode-sdk/cli)
-* [Bindings](https://github.com/geode-sdk/bindings/)
-* [Dev Tools](https://github.com/geode-sdk/DevTools)
