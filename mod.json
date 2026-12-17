@@ -1,0 +1,19 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "keilhergd.chokeanalyzer",
+    "name": "ChokeAnalyzer",
+    "version": "v1.5.0",
+    "developer": "keilhergd",
+    "description": "Analiza tus muertes en modo normal y muestra los peores choke-points con guardado persistente.",
+    "resources": {
+        "sprites": [
+            "resources/youtube-icon.png"
+        ]
+    }
+}
